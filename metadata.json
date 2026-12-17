@@ -1,0 +1,6 @@
+{
+  "name": "Keluarga HDS",
+  "description": "Aplikasi direktori keluarga, generasi, hari jadi, dan memoir Keluarga HDS serta templat kod Google Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
